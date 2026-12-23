@@ -55,7 +55,7 @@ Ce que vit un client qui me contacte, étape par étape :
 3. **Proposition à périmètre clair**
    Livrables nommés, critères d'acceptation et de succès. Pas de régie déguisée.
 4. **Livraison par paliers**
-   Quick wins d'abord, puis stabilisation durable, sans interruption de service.
+   Quick wins d'abord, puis stabilisation durable, sans interruption de service constatée sur le périmètre.
 5. **Transfert**
    Documentation, runbooks et registre de preuves pour vos équipes.
 

@@ -56,7 +56,7 @@ What a client experiences when they reach out, step by step:
 3. **Clear-scope proposal**
    Named deliverables, acceptance and success criteria. No disguised T&M.
 4. **Phased delivery**
-   Quick wins first, then durable stabilization, with no service interruption.
+   Quick wins first, then durable stabilization, with no service interruption observed on the perimeter.
 5. **Handover**
    Documentation, runbooks and evidence register for your teams.
 
