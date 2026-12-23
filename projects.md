@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Projets"
+title: "Projets et parcours : IAM, banque, assurance, plateformes agentiques"
 permalink: /projects
 description: "Projets récents et missions par client, orientés modernisation, sécurité et intégration."
 alternate: /en/projects
@@ -11,7 +11,7 @@ hero_subtitle: "Finance, assurance, SaaS et plateformes B2B"
 ## Dernières expériences (extraits)
 
 {% for exp in site.experiences %}
-### {% if exp.logo %}<img src="{{ exp.logo | relative_url }}" alt="{{ exp.company }}" width="28" height="28" style="vertical-align: middle; margin-right: 0.4rem; border-radius: 4px;"/>{% endif %}{{ exp.company }} · {{ exp.role }}{% if exp.period %} ({{ exp.period }}){% endif %}
+### {% if exp.logo %}<img src="{{ exp.logo | relative_url }}" alt="{{ exp.company }}" width="28" height="28" style="vertical-align: middle; margin-right: 0.4rem; border-radius: 4px;"/>{% endif %}{{ exp.company }} · {{ exp.role }}{% if exp.period != blank %} ({{ exp.period }}){% endif %}
 - {{ exp.description }}
 {% for h in exp.highlights %}- {{ h }}
 {% endfor %}

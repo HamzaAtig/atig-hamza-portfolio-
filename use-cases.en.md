@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Use cases"
+title: "Use cases: agent governance, IAM, measured modernization"
 permalink: /en/use-cases
 lang: en
 description: "Use cases for cloud modernization, IAM security, DevSecOps, integration and performance benchmarking (Java, GraalVM, Spring Boot, Go, Rust)."

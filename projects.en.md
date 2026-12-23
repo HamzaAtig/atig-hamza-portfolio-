@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Projects"
+title: "Projects and track record: IAM, banking, insurance, agentic platforms"
 permalink: /en/projects
 lang: en
 description: "Recent projects and client missions focused on modernization, security and integration."
@@ -12,7 +12,7 @@ hero_subtitle: "Finance, insurance, SaaS and B2B platforms"
 ## Latest experience (excerpts)
 
 {% for exp in site.experiences %}
-### {% if exp.logo %}<img src="{{ exp.logo | relative_url }}" alt="{{ exp.company }}" width="28" height="28" style="vertical-align: middle; margin-right: 0.4rem; border-radius: 4px;"/>{% endif %}{{ exp.company }} · {{ exp.role_en }}{% if exp.period_en %} ({{ exp.period_en }}){% endif %}
+### {% if exp.logo %}<img src="{{ exp.logo | relative_url }}" alt="{{ exp.company }}" width="28" height="28" style="vertical-align: middle; margin-right: 0.4rem; border-radius: 4px;"/>{% endif %}{{ exp.company_en | default: exp.company }} · {{ exp.role_en }}{% if exp.period_en != blank %} ({{ exp.period_en }}){% endif %}
 - {{ exp.description_en }}
 {% for h in exp.highlights_en %}- {{ h }}
 {% endfor %}
@@ -24,7 +24,7 @@ hero_subtitle: "Finance, insurance, SaaS and B2B platforms"
 
 | Client | Sector | Mission type |
 |---|---|---|
-{% for project in site.projects %}| {{ project.client }} | {{ project.sector_en }} | {{ project.mission_en }} |
+{% for project in site.projects %}| {{ project.client_en | default: project.client }} | {{ project.sector_en }} | {{ project.mission_en }} |
 {% endfor %}
 
 ---

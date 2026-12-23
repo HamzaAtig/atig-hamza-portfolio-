@@ -55,7 +55,7 @@ Pour plus de détails : [voir la stratégie]({{ "/strategie" | relative_url }}).
 ## Aujourd'hui
 
 {% for exp in site.experiences limit:3 %}
-### {% if exp.logo %}<img src="{{ exp.logo | relative_url }}" alt="{{ exp.company }}" width="28" height="28" style="vertical-align: middle; margin-right: 0.4rem; border-radius: 4px;"/>{% else %}<i class="fas fa-{{ exp.icon }}"></i>{% endif %} {{ exp.company }} · {{ exp.role }}{% if exp.period %} *({{ exp.period }})*{% endif %}
+### {% if exp.logo %}<img src="{{ exp.logo | relative_url }}" alt="{{ exp.company }}" width="28" height="28" style="vertical-align: middle; margin-right: 0.4rem; border-radius: 4px;"/>{% else %}<i class="fas fa-{{ exp.icon }}"></i>{% endif %} {{ exp.company }} · {{ exp.role }}{% if exp.period and exp.period != "" %} *({{ exp.period }})*{% endif %}
 - {{ exp.description }}
 {% for h in exp.highlights %}- {{ h }}
 {% endfor %}

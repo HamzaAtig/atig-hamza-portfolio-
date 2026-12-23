@@ -116,8 +116,6 @@ experiences:
   - company: "ATIG IT Consulting"
     role: "Architecte Sécurité & IAM, gouvernance des agents IA"
     role_en: "Security & IAM Architect, AI agent governance"
-    period: ""
-    period_en: ""
     icon: "rocket"
     description: "Missions d'architecture en environnements régulés, expertise basée sur deux plateformes construites hors missions, pilotes encadrés avec partenaires."
     description_en: "Architecture engagements in regulated environments, expertise built on two platforms developed outside client engagements, supervised pilots with partners."
@@ -169,6 +167,7 @@ experiences:
       - "v0.9 Foundations, first supervised client deployment sought as design partner"
 
   - company: "Banque d'investissement"
+    company_en: "Investment banking"
     role: "Architecte SI transverse"
     role_en: "Transversal IT Architect"
     period: "depuis mai 2026"
@@ -563,12 +562,14 @@ use_cases:
 # ------------------------------------------------------------------------------
 projects:
   - client: "ATIG IT Consulting : produits IA"
+    client_en: "ATIG IT Consulting: AI platforms"
     sector: "Cybersécurité & IA agentique"
     sector_en: "Cybersecurity & agentic AI"
     mission: "Conception & développement d'Aegis Defend (SOAR) et AgentForge (multi-agents)"
     mission_en: "Design & build of Aegis Defend (SOAR) and AgentForge (multi-agent factory)"
 
   - client: "Banque d'investissement"
+    client_en: "Investment banking"
     sector: "Banque d'investissement"
     sector_en: "Investment banking"
     mission: "Architecte SI transverse : trade finance, paiements temps réel, modernisation Java/Spring, gouvernance IA et agents de code"

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Cas d'usage"
+title: "Cas d'usage : gouvernance d'agents, IAM, modernisation mesurée"
 permalink: /cas-usage
 lang: fr
 description: "Cas d'usage de modernisation cloud, sécurité IAM, DevSecOps, intégration et benchmark de performance (Java, GraalVM, Spring Boot, Go, Rust)."

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "About: Hamza Atig, freelance architect"
+title: "About: Hamza Atig, Security & IAM architect"
 permalink: /en/about
 lang: en
 description: "Hamza Atig, Security and IAM architect, 15 years in banking, asset management and insurance. Identity for humans, machines and AI agents: IAM, PAM, PKI, Zero Trust, agent governance. Creator of Aegis Defend and AgentForge."

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "À propos : Hamza Atig, architecte freelance"
+title: "À propos : Hamza Atig, architecte Sécurité & IAM"
 permalink: /about
 description: "Hamza Atig, architecte Sécurité et IAM, 15 ans en banque, gestion d'actifs et assurance. Identité des humains, des machines et des agents IA : IAM, PAM, PKI, Zero Trust, gouvernance des agents. Concepteur d'Aegis Defend et AgentForge."
 keywords: "Hamza Atig, architecte sécurité, architecte IAM, Keycloak, PAM, PKI, Zero Trust, gouvernance des agents IA, 15 ans, banque, assurance, Paris, Aegis Defend, AgentForge"
