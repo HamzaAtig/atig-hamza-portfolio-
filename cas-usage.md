@@ -9,7 +9,7 @@ hero_title: "Cas d'usage : modernisation, sécurité et intégration"
 hero_subtitle: "Exemples concrets orientés résultats : architecture, sécurité, performance"
 ---
 
-Quatre exemples concrets. Ouvrez celui qui vous intéresse.
+Cinq exemples concrets. Ouvrez celui qui vous intéresse.
 
 <details class="uc" id="benchmark" open markdown="1">
 <summary>Choisir une pile technique par la mesure <span class="uc-tag">Benchmark · Java, Go, Rust · Spring Boot</span></summary>

@@ -129,7 +129,7 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "{{ site.author.name }}",
-        "jobTitle": "{% if page.lang == 'en' %}Solutions, cloud security & agentic AI architect{% else %}Architecte solutions, securite cloud & IA agentique{% endif %}",
+        "jobTitle": "{% if page.lang == 'en' %}Security & IAM architect{% else %}Architecte Securite & IAM{% endif %}",
         "url": "{{ site.url }}{{ '/' | relative_url }}",
         "image": "{{ site.url }}{{ site.logo | relative_url }}",
         "email": "mailto:{{ site.email }}",
@@ -162,7 +162,7 @@
           "Human-in-the-Loop (HITL)",
           "LLM guardrails",
           "Multi-agent orchestration",
-          "Autonomous SOAR",
+          "AI agent governance",
           "MITRE ATT&CK",
           "Kubernetes",
           "Java",
@@ -173,13 +173,13 @@
           {
             "@type": "SoftwareApplication",
             "name": "Aegis Defend",
-            "description": "Autonomous agentic SOAR for SMBs — 18 AI agents, LangGraph, RAG, HITL",
+            "description": "SOC decision layer: 4 specialized squads and a supervisor, explained verdicts, graduated autonomy",
             "applicationCategory": "SecurityApplication"
           },
           {
             "@type": "SoftwareApplication",
             "name": "AgentForge",
-            "description": "Multi-agent software factory — LangGraph pipeline, OutputContract, HITL",
+            "description": "Multi-agent software factory: specialized agents, policy gates, mutation testing, human oversight",
             "applicationCategory": "DeveloperApplication"
           }
         ]
@@ -190,7 +190,7 @@
       {
         "@context": "https://schema.org",
         "@type": "Service",
-        "name": "{% if page.lang == 'en' %}Cloud modernization, security, DevSecOps & agentic AI{% else %}Modernisation cloud, securite, DevSecOps et IA agentique{% endif %}",
+        "name": "{% if page.lang == 'en' %}Security, IAM and AI agent governance{% else %}Securite, IAM et gouvernance des agents IA{% endif %}",
         "provider": {
           "@type": "Person",
           "name": "{{ site.author.name }}"
@@ -311,10 +311,10 @@
             <span class="hero-subtitle">{{ page.hero_subtitle }}</span>
           {% endif %}
         {% elsif page.lang == "en" %}
-          <span class="icon">💼</span> {{ site.author.name }} —
+          <span class="icon">💼</span> {{ site.author.name }} ·
           <span class="highlight">{{ site.author.title_en }}</span>
         {% else %}
-          <span class="icon">💼</span> {{ site.author.name }} —
+          <span class="icon">💼</span> {{ site.author.name }} ·
           <span class="highlight">{{ site.author.title }}</span>
         {% endif %}
       </h1>
@@ -334,7 +334,7 @@
 
     <!-- Footer -->
     <footer>
-      &copy; {{ site.time | date: "%Y" }} <strong>{{ site.author.name }}</strong> —
+      &copy; {{ site.time | date: "%Y" }} <strong>{{ site.author.name }}</strong> ·
       {% if page.lang == "en" %}All rights reserved.{% else %}Tous droits réservés.{% endif %}
       · <a href="#" data-cc-open>Cookies</a>
     </footer>

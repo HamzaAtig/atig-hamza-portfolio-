@@ -12,7 +12,7 @@ hero_subtitle: "Finance, insurance, SaaS and B2B platforms"
 ## Latest experience (excerpts)
 
 {% for exp in site.experiences %}
-### {% if exp.logo %}<img src="{{ exp.logo | relative_url }}" alt="{{ exp.company }}" width="28" height="28" style="vertical-align: middle; margin-right: 0.4rem; border-radius: 4px;"/>{% endif %}{{ exp.company }} · {{ exp.role_en }} ({{ exp.period_en }})
+### {% if exp.logo %}<img src="{{ exp.logo | relative_url }}" alt="{{ exp.company }}" width="28" height="28" style="vertical-align: middle; margin-right: 0.4rem; border-radius: 4px;"/>{% endif %}{{ exp.company }} · {{ exp.role_en }}{% if exp.period_en %} ({{ exp.period_en }}){% endif %}
 - {{ exp.description_en }}
 {% for h in exp.highlights_en %}- {{ h }}
 {% endfor %}
@@ -30,6 +30,8 @@ hero_subtitle: "Finance, insurance, SaaS and B2B platforms"
 ---
 
 ## Own products
+
+Personal platforms built outside client engagements, started during the Amundi period and developed over several years.
 
 {% for solution in site.ai_solutions %}{% if solution.product_url %}
 ### {{ solution.name }}

@@ -9,7 +9,7 @@ hero_title: "Use cases: modernization, security and integration"
 hero_subtitle: "Concrete examples with measurable outcomes"
 ---
 
-Four concrete examples. Open the one that interests you.
+Five concrete examples. Open the one that interests you.
 
 <details class="uc" id="benchmark" open markdown="1">
 <summary>Choosing a tech stack by measuring it <span class="uc-tag">Benchmark · Java, Go, Rust · Spring Boot</span></summary>

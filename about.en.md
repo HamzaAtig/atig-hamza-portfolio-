@@ -1,13 +1,13 @@
 ---
 layout: default
-title: "About — Hamza Atig, freelance architect"
+title: "About: Hamza Atig, freelance architect"
 permalink: /en/about
 lang: en
-description: "Hamza Atig, freelance solutions, cloud security and agentic AI architect in Paris. 15 years of experience in modernization, IAM, DevSecOps and agentic AI. Creator of Aegis Defend and AgentForge."
-keywords: "Hamza Atig, freelance solutions architect, cloud security architect, agentic AI, 15 years experience, modernization, IAM, DevSecOps, Paris, Aegis Defend, AgentForge"
+description: "Hamza Atig, Security and IAM architect, 15 years in banking, asset management and insurance. Identity for humans, machines and AI agents: IAM, PAM, PKI, Zero Trust, agent governance. Creator of Aegis Defend and AgentForge."
+keywords: "Hamza Atig, security architect, IAM architect, Keycloak, PAM, PKI, Zero Trust, AI agent governance, 15 years, banking, insurance, Paris, Aegis Defend, AgentForge"
 alternate: /about
-hero_title: "Solutions, cloud security & agentic AI architect (freelance)"
-hero_subtitle: "<span class=\"exp-years\" data-exp-start-year=\"2011\" data-exp-start-month=\"7\">15</span> years of experience in modernization, security and agentic AI"
+hero_title: "Security & IAM architect"
+hero_subtitle: "<span class=\"exp-years\" data-exp-start-year=\"2011\" data-exp-start-month=\"7\">15</span> years in banking, asset management and insurance: security and IAM"
 ---
 
 <div style="display: flex; align-items: center; gap: 2rem; margin-top: 2rem;">
@@ -15,9 +15,9 @@ hero_subtitle: "<span class=\"exp-years\" data-exp-start-year=\"2011\" data-exp-
 
   <div>
     <h2>About me</h2>
-    <p>{{ site.author.title_en }} with <span class="exp-years" data-exp-start-year="{{ site.author.experience_start_year }}" data-exp-start-month="{{ site.author.experience_start_month }}">15</span> years of experience, working on critical platforms where performance, resilience, and compliance are key.</p>
+    <p>Security & IAM Architect, <span class="exp-years" data-exp-start-year="{{ site.author.experience_start_year }}" data-exp-start-month="{{ site.author.experience_start_month }}">15</span> years in banking, asset management and insurance. I design identity for humans, machines and AI agents where an error becomes an incident: federation, PAM, PKI, Zero Trust, and agent governance in production.</p>
     <p>My role: stabilize operations, secure data flows, and design realistic modernization paths without service disruption.</p>
-    <p>With two agentic AI products designed end to end (Aegis Defend, AgentForge), I also bring an architecture-first view of LLM systems — orchestration, human control, observability, security.</p>
+    <p>With two agentic AI products designed end to end (Aegis Defend, AgentForge), I also bring an architecture-first view of LLM systems: orchestration, human control, observability, security.</p>
   </div>
 </div>
 
@@ -26,16 +26,16 @@ hero_subtitle: "<span class=\"exp-years\" data-exp-start-year=\"2011\" data-exp-
 ## What I deliver
 
 - **Pragmatic modernization**: legacy to cloud-ready architectures, decoupling, industrialization.
-- **Security & IAM**: SSO/OAuth2, OWASP hardening, access governance.
+- **IAM and federation**: Keycloak at scale, OAuth 2.0, OpenID Connect, SAML 2.0, LDAP/Active Directory identity brokering, MFA and WebAuthn, migration of more than twenty applications. PAM and secrets: least privilege, Just-in-Time, Zero Standing Privileges, break-glass, vaults and rotation. End-to-end PKI and mTLS, Zero Trust API architecture.
 - **Integration & interoperability**: API design, event-driven, B2B mediation.
 - **Observability & reliability**: metrics, logs, alerting, SLOs, stabilization plans.
-- **Applied agentic AI**: LangGraph architecture, pgvector RAG, HITL, LLM guardrails. Aegis Defend (autonomous SOAR) and AgentForge (multi-agent factory) as product references.
+- **AI agent governance**: agent registry and named owners, dedicated identity per agent, intersected permissions, policy gates before tool execution, Human-in-the-Loop graduated by criticality and reversibility, mutation- and metric-based evaluation, observability and cost per run. Two platforms built outside client engagements are the proof: AgentForge and Aegis Defend.
 
 ---
 
 ## Agentic AI & quality
 
-I designed and built two agentic AI products (Aegis Defend, AgentForge) with an architecture-first approach: LangGraph, pgvector RAG, HITL, guardrails. This expertise transfers to your own use cases — SOC assistant, dev copilot, domain RAG.
+I designed and built two agentic AI products (Aegis Defend, AgentForge) with an architecture-first approach: LangGraph, pgvector RAG, HITL, guardrails. This expertise transfers to your own use cases: SOC assistant, dev copilot, domain RAG.
 
 Day to day, I also use AI to accelerate analysis, improve diagnostic reliability, and enhance delivery quality. AI is an accelerator, not a substitute: every recommendation is technically validated.
 
@@ -45,9 +45,9 @@ Day to day, I also use AI to accelerate analysis, improve diagnostic reliability
 
 ## My approach
 
-- Rapid, fact-based diagnosis — no tunneling
+- Rapid, fact-based diagnosis, no tunneling
 - Architecture blueprint and quick-win prioritization
-- Architecture-first on AI topics: orchestration, HITL, guardrails, observability — no prompt magic
+- Architecture-first on AI topics: orchestration, HITL, guardrails, observability, no prompt magic
 - Phased delivery with operational handover
 - Impact measurement: SLOs, remediation metrics, audit trail
 
@@ -57,13 +57,15 @@ Day to day, I also use AI to accelerate analysis, improve diagnostic reliability
 
 Finance & asset management · Insurance · Online banking · B2B SaaS · SMB cybersecurity
 
+Recent background: transversal IT architect in investment banking since May 2026, trade finance, real-time payments, AI governance; three years at Amundi, 2023-2026, Keycloak IAM, mTLS, PKI; Crédit Agricole Assurances, Orange Bank, Allianz Trade, INNSO.
+
 ---
 
 ## Additional info
 
 - **Location**: {{ site.author.location }}
 - **Status**: {{ site.author.status }}
-- **Formats**: short missions, fixed-price packages, or sprint support
+- **Formats**: architecture engagements, fixed-price diagnostics and framings, supervised pilots, delivery through MSSP/ESN partners
 - **Languages**: French / English
 
 ---
@@ -71,7 +73,7 @@ Finance & asset management · Insurance · Online banking · B2B SaaS · SMB cyb
 ## Education
 
 {% for edu in site.education %}
-- **{{ edu.year }}** — {{ edu.degree_en }}{% if edu.school_en %}, {{ edu.school_en }}{% endif %}
+- **{{ edu.year }}** : {{ edu.degree_en }}{% if edu.school_en %}, {{ edu.school_en }}{% endif %}
 {% endfor %}
 
 ---
@@ -79,7 +81,7 @@ Finance & asset management · Insurance · Online banking · B2B SaaS · SMB cyb
 ## Certifications
 
 {% for cert in site.certifications %}
-- **{{ cert.name }}** — {{ cert.description_en }}
+- **{{ cert.name }}** : {{ cert.description_en }}
 {% endfor %}
 
 ---

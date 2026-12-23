@@ -1,12 +1,12 @@
 ---
 layout: default
-title: "Contact — Book a free diagnostic call (30 min) | Hamza Atig"
+title: "Contact: Book a free diagnostic call (30 min)"
 permalink: /en/contact
 lang: en
-description: "Book a free 30-min call with Hamza Atig, freelance solutions, cloud security and agentic AI architect in Paris. Calendly, email or LinkedIn. Response within 24-48h."
-keywords: "contact freelance architect Paris, book free diagnostic call, Calendly Hamza Atig, fixed-price mission, agentic AI, cloud security"
+description: "Book a free 30-min call with Hamza Atig, Security and IAM architect in Paris. Calendly, email or LinkedIn. Response within 24-48h."
+keywords: "contact Security and IAM architect Paris, book diagnostic call, Calendly Hamza Atig, fixed-price mission, IAM, AI agent governance"
 alternate: /contact
-hero_title: "Contact solutions, cloud security & agentic AI architect"
+hero_title: "Contact Security & IAM architect"
 hero_subtitle: "Paris - fixed-price missions and AI pilots"
 ---
 

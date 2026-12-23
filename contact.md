@@ -1,11 +1,11 @@
 ---
 layout: default
-title: "Contact — Réservez un diagnostic gratuit (30 min) | Hamza Atig"
+title: "Contact : Réservez un diagnostic gratuit (30 min)"
 permalink: /contact
-description: "Réservez un créneau gratuit (30 min) avec Hamza Atig, architecte solutions, sécurité cloud et IA agentique freelance à Paris. Calendly, email ou LinkedIn. Réponse 24-48h."
-keywords: "contact architecte freelance Paris, réserver diagnostic gratuit, Calendly Hamza Atig, mission forfaitaire, IA agentique, sécurité cloud"
+description: "Réservez un créneau gratuit (30 min) avec Hamza Atig, architecte Sécurité et IAM freelance à Paris. Calendly, email ou LinkedIn. Réponse 24-48h."
+keywords: "contact architecte Sécurité et IAM Paris, réserver diagnostic, Calendly Hamza Atig, mission forfaitaire, IAM, gouvernance des agents IA"
 alternate: /en/contact
-hero_title: "Contact architecte solutions, sécurité cloud & IA agentique"
+hero_title: "Contact architecte Sécurité et IAM"
 hero_subtitle: "Paris : missions forfaitaires et pilotes IA"
 ---
 
